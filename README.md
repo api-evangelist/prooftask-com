@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ProofTask | Client approval and proof of delivery is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://prooftask.com/
+ProofTask provides a platform for client approval and proof of delivery, enabling teams to agree on what counts as done and maintain signed records of outcomes. The service supports outcome‑based pricing, transparent acceptance records, and integrates with existing project workflows to ensure accountability and trust between parties. It offers APIs for creating, retrieving, and managing approval records, supporting multiple languages and frameworks, and includes detailed documentation and SDKs for developers.
+
+**Areas:** Company · Approval · Delivery · OutcomePricing · SaaS
+
+## ProofTask | Client approval and proof of delivery on APIs.io
+
+Everything profiled for ProofTask | Client approval and proof of delivery is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prooftask-com/](https://apis.io/providers/prooftask-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [ProofTask Public API](https://apis.io/apis/prooftask-com/prooftask-public-api/) — Public API providing approval and delivery endpoints.
+- [ProofTask | Client approval and proof of delivery C API](https://apis.io/apis/prooftask-com/prooftask-com-c-api/) — The C API from ProofTask | Client approval and proof of delivery, for c.
+- [ProofTask | Client approval and proof of delivery Discover API](https://apis.io/apis/prooftask-com/prooftask-com-discover-api/) — The Discover API from ProofTask | Client approval and proof of delivery, for discover.
+- [ProofTask | Client approval and proof of delivery Public API](https://apis.io/apis/prooftask-com/prooftask-com-public-api/) — The Public API from ProofTask | Client approval and proof of delivery, for public.
+- [ProofTask | Client approval and proof of delivery .well Known API](https://apis.io/apis/prooftask-com/prooftask-com-well-known-api/) — The .well Known API from ProofTask | Client approval and proof of delivery, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ProofTask | Client approval and proof of delivery Agentic Access](https://apis.io/agentic-access/prooftask-com/prooftask-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Prooftask Com Context](https://apis.io/jsonld/prooftask-com/prooftask-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ProofTask | Client approval and proof of delivery API Rules](https://apis.io/rules/prooftask-com/prooftask-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ProofTask | Client approval and proof of delivery Authentication](https://apis.io/security/prooftask-com/prooftask-com-authentication/)
+- [ProofTask | Client approval and proof of delivery Domain Security](https://apis.io/security/prooftask-com/prooftask-com-domain-security/)
+- [ProofTask | Client approval and proof of delivery Trust Center](https://apis.io/security/prooftask-com/prooftask-com-trust-center/)
+- [ProofTask | Client approval and proof of delivery Vulnerability Disclosure](https://apis.io/security/prooftask-com/prooftask-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ProofTask | Client approval and proof of delivery Plans Pricing](https://apis.io/plans/prooftask-com/prooftask-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ProofTask | Client approval and proof of delivery Rate Limits](https://apis.io/rate-limits/prooftask-com/prooftask-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://prooftask.com/)
+- [Documentation](https://prooftask.com/developers)
+- [API reference](https://prooftask.com/api/public/openapi.json)
+- [Pricing](https://prooftask.com/pricing)
+- [Support](https://prooftask.com/support)
+- [Changelog](https://prooftask.com/changelog)
+- [Security](https://prooftask.com/security)
+- [Privacy policy](https://prooftask.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.0** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 52.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 49.5 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 46.4 |
+
+**Agent readiness 48.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 31.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/prooftask-com/](https://apis.io/providers/prooftask-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ProofTask | Client approval and proof of delivery: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/prooftask-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
